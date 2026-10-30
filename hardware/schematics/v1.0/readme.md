@@ -1,0 +1,3 @@
+- tinkercad schematic
+- breadboard wiring
+- pinout 
